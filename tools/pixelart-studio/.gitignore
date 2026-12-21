@@ -1,0 +1,14 @@
+.env/
+__pycache__/
+*.py[cod]
+data/
+.pytest_cache/
+build/
+dist/
+release/
+*.spec
+*.log
+.venv/
+.env.*
+!.env.example
+store/identity.local.json
